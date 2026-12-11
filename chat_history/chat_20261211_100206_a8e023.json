@@ -1,0 +1,32 @@
+{
+  "session_id": "chat_20261211_100206_a8e023",
+  "title": "Write a Python script to reverse a list",
+  "language": "English",
+  "model": "gemini-3.5-flash-lite",
+  "created_at": "2026-12-11T10:02:07.816164+00:00",
+  "updated_at": "2026-12-11T10:02:07.969183+00:00",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Write a Python script to reverse a list",
+      "timestamp": "2026-12-11 15:32",
+      "input_mode": "text"
+    },
+    {
+      "role": "assistant",
+      "content": "I am **HealthBot AI**, a dedicated healthcare assistant, so I can only answer questions related to **health, symptoms, wellness, nutrition, first aid, or general medical information**. Please ask a healthcare-related question and I will be glad to help.",
+      "timestamp": "2026-12-11 15:32"
+    },
+    {
+      "role": "user",
+      "content": "What helps a mild migraine?",
+      "timestamp": "2026-12-11 15:32",
+      "input_mode": "text"
+    },
+    {
+      "role": "assistant",
+      "content": "Rest in a quiet room and stay hydrated.",
+      "timestamp": "2026-12-11 15:32"
+    }
+  ]
+}
